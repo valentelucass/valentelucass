@@ -2,7 +2,9 @@
 
 ## Analista e Desenvolvedor de Sistemas Júnior
 
-Atuo no desenvolvimento de sistemas internos, na integração de dados e na automação de rotinas operacionais. Trabalho com SQL Server e MySQL e versiono o código com Git.
+Vim de gestão e empreendedorismo para o desenvolvimento de software. No trabalho, gosto de entender a rotina de quem vai usar o sistema. Em paralelo, crio e publico meus próprios aplicativos.
+
+**[Baixar meus aplicativos em lucasandrade.pro](https://lucasandrade.pro/)**
 
 ### Sistemas desenvolvidos para a empresa
 
@@ -19,7 +21,7 @@ Atuo no desenvolvimento de sistemas internos, na integração de dados e na auto
 | :--- | :--- |
 | [Radar de Vagas](https://github.com/valentelucass/radar-de-vagas-releases) | Uma ferramenta para organizar oportunidades e acompanhar candidaturas. |
 | [Jujuba](https://github.com/valentelucass/jujuba-realeases) | Um aplicativo para explorar bancos de dados e acompanhar o uso de recursos. |
-| [Tela Viva](https://github.com/valentelucass/tela-viva-releases) | Um espaço para pesquisar referências, narrar e editar vídeos. |
+| [Tela Viva](https://usetelaviva.com.br/) | Um espaço para pesquisar referências, narrar e editar vídeos. |
 
 ### Formação
 
@@ -27,14 +29,13 @@ Atuo no desenvolvimento de sistemas internos, na integração de dados e na auto
 Em formação no Centro Universitário Senac, em São Paulo.
 
 <details>
-<summary>Outras tecnologias que usei na graduação</summary>
+<summary>Ferramentas e experiências</summary>
 
-- **Web** · HTML, JavaScript e Angular.
-- **Dados** · SQLite.
-- **Nuvem** · Azure e AWS.
+- **Dados e versionamento** · SQL Server, MySQL e Git.
+- **Na graduação** · HTML, JavaScript, Angular, SQLite, Azure e AWS.
 
 </details>
 
 ---
 
-[Portfólio](https://lucasandrade.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dev-lucasandrade/) · [E-mail](mailto:lucasmac.dev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/dev-lucasandrade/) · [E-mail](mailto:lucasmac.dev@gmail.com)
