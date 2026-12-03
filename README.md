@@ -4,7 +4,7 @@
 
 Minha primeira oportunidade profissional foi tocar minha própria loja online. Eu cuidava da operação, do marketing, do atendimento e da gestão de anúncios. Depois, migrei para o desenvolvimento de software.
 
-Entrei na área em meio às mudanças da IA generativa. Hoje uso IA para gerar código e construir aplicativos mais rápido. Sigo aprendendo enquanto desenvolvo e publico meus próprios produtos.
+Hoje, meu foco é criar e modernizar os sistemas internos da empresa onde trabalho. Busco reduzir as etapas manuais e organizar os processos para facilitar o dia a dia da equipe. Em paralelo, desenvolvo projetos pessoais.
 
 **[Baixar meus aplicativos em lucasandrade.pro](https://lucasandrade.pro/)**
 
