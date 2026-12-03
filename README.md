@@ -2,7 +2,9 @@
 
 ## Analista e Desenvolvedor de Sistemas Júnior
 
-Vim de gestão e empreendedorismo para o desenvolvimento de software. No trabalho, gosto de entender a rotina de quem vai usar o sistema. Em paralelo, crio e publico meus próprios aplicativos.
+Minha primeira oportunidade profissional foi tocar minha própria loja online. Eu cuidava da operação, do marketing, do atendimento e da gestão de anúncios. Depois, migrei para o desenvolvimento de software.
+
+Entrei na área em meio às mudanças da IA generativa. Hoje uso IA para gerar código e construir aplicativos mais rápido. Sigo aprendendo enquanto desenvolvo e publico meus próprios produtos.
 
 **[Baixar meus aplicativos em lucasandrade.pro](https://lucasandrade.pro/)**
 
