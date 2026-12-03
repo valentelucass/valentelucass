@@ -2,7 +2,7 @@
 
 ## Analista e Desenvolvedor de Sistemas Júnior
 
-Minha primeira oportunidade profissional foi tocar minha própria loja online. Eu cuidava da operação, do marketing, do atendimento e da gestão de anúncios. Depois, migrei para o desenvolvimento de software.
+Minha primeira oportunidade profissional foi criar uma loja totalmente online. Eu trabalhava de casa, cuidando do atendimento, do marketing e do tráfego pago, enquanto os entregadores levavam os pedidos aos clientes. Quatro anos depois, me mudei para São Paulo e comecei a estudar desenvolvimento de software.
 
 Hoje, meu foco é criar e modernizar os sistemas internos da empresa onde trabalho. Busco reduzir as etapas manuais e organizar os processos para facilitar o dia a dia da equipe. Em paralelo, desenvolvo projetos pessoais.
 
