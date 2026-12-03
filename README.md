@@ -33,8 +33,9 @@ Em formação no Centro Universitário Senac, em São Paulo.
 <details>
 <summary>Ferramentas e experiências</summary>
 
-- **Dados e versionamento** · SQL Server, MySQL e Git.
+- **Dados e versionamento** · SQL, SQL Server, MySQL, PostgreSQL e Git.
 - **Na graduação** · HTML, JavaScript, Angular, SQLite, Azure e AWS.
+- **Organização e design** · Experiência com Notion e contato com Figma.
 
 </details>
 
