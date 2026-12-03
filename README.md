@@ -1,7 +1,3 @@
-README.md
-Ver prévia
-Copiar README
-README copiado.
 <h1><img src="media/capa.webp" width="1120" alt="Lucas Andrade. Escolhas técnicas. React com TypeScript para interfaces, Java para serviços, Python para automação e Rust para eficiência de memória." /></h1>
 
 ## Analista e Desenvolvedor de Sistemas Júnior
@@ -42,4 +38,3 @@ Em formação no Centro Universitário Senac, em São Paulo.
 ---
 
 [Portfólio](https://lucasandrade.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dev-lucasandrade/) · [E-mail](mailto:lucasmac.dev@gmail.com)
-
