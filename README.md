@@ -1,58 +1,45 @@
-## 👨🏻‍💻 Lucas Andrade
+README.md
+Ver prévia
+Copiar README
+README copiado.
+<h1><img src="media/capa.webp" width="1120" alt="Lucas Andrade. Escolhas técnicas. React com TypeScript para interfaces, Java para serviços, Python para automação e Rust para eficiência de memória." /></h1>
 
-**Desenvolvedor Fullstack | Foco em Back-end | Java, SQL & Dados**
+## Analista e Desenvolvedor de Sistemas Júnior
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **Senac SP**.  
-Em transição de carreira após experiência em gestão e empreendedorismo.  
-Interesse forte em **Back-end**, **ETL**, **automação** e **dados**.
+Atuo no desenvolvimento de sistemas internos, na integração de dados e na automação de rotinas operacionais. Trabalho com SQL Server e MySQL e versiono o código com Git.
 
-📩 Contato: **lucasmac.dev@gmail.com**
+### Sistemas desenvolvidos para a empresa
 
----
+- Gestão de armazéns e estoques
+- Avaliação de desempenho de equipes
+- Conferência de fretes para envio à Polícia Federal
+- Integração de documentos de transporte
+- Extração e integração de dados operacionais
+- Automação de relatórios de frete
 
-## 🧠 Stacks
+### Projetos pessoais em desenvolvimento
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,java,python,docker,azure,mysql,mongodb,git,figma,notion&perline=15" />
-</p>
+| Projeto | O que estou construindo |
+| :--- | :--- |
+| [Radar de Vagas](https://github.com/valentelucass/radar-de-vagas-releases) | Uma ferramenta para organizar oportunidades e acompanhar candidaturas. |
+| [Jujuba](https://github.com/valentelucass/jujuba-realeases) | Um aplicativo para explorar bancos de dados e acompanhar o uso de recursos. |
+| [Tela Viva](https://github.com/valentelucass/tela-viva-releases) | Um espaço para pesquisar referências, narrar e editar vídeos. |
 
----
+### Formação
 
-## 🚀 Projetos em Destaque
+**Análise e Desenvolvimento de Sistemas**  
+Em formação no Centro Universitário Senac, em São Paulo.
 
-### 🔹 ETL - Integração ESL Cloud
-Pipeline automatizado para extração e tratamento de dados via API ESL Cloud.  
-Ingestão e persistência estruturada de informações de precificação e hardware.
+<details>
+<summary>Outras tecnologias que usei na graduação</summary>
 
-🔗 Repositório: https://github.com/valentelucass/script-etl-automacao
+- **Web** · HTML, JavaScript e Angular.
+- **Dados** · SQLite.
+- **Nuvem** · Azure e AWS.
 
----
-
-### 🔹 RPA - Automação TMS
-Bot para automação de processos em sistemas de transporte.  
-Login, download de relatórios e scraping de minutas, reduzindo tarefas manuais repetitivas.
-
-🔗 Repositório: https://github.com/valentelucass/rpa-tms
-
----
-
-### 🔹 Portfólio
-Meu portfólio com projetos e informações profissionais.
-
-🌐 Site: https://lucasandrade.vercel.app  
-📂 Código: https://github.com/valentelucass/portfolio.git
+</details>
 
 ---
 
-## 🌍 Idiomas
+[Portfólio](https://lucasandrade.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/dev-lucasandrade/) · [E-mail](mailto:lucasmac.dev@gmail.com)
 
-- 🇧🇷 Português (Nativo)
-- 🇺🇸 Inglês (Técnico)
-
----
-
-## 🎯 Interesses
-
-- Back-end e Dados
-- ETL e Automação
-- Jogos casuais e ficção científica
